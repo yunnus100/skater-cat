@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yunnus100.github.io/skater-cat/sitemap.xml
